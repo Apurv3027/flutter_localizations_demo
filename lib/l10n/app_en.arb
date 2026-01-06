@@ -1,0 +1,7 @@
+{
+  "appTitle": "Flutter Localizations Demo",
+  "appDescription": "This app shows a short description in English.",
+  "@appDescription": {
+    "description": "Short description about the app to display on screen"
+  }
+}

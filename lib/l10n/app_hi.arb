@@ -1,0 +1,7 @@
+{
+  "appTitle": "Flutter लोकलाइज़ेशन डेमो",
+  "appDescription": "यह ऐप हिंदी में संक्षिप्त विवरण दिखाता है।",
+  "@appDescription": {
+    "description": "Short description about the app to display on screen"
+  }
+}
